@@ -1,0 +1,9 @@
+customtkinter
+selenium
+webdriver_manager
+pynput
+soundcard
+numpy<2.0
+pyinstaller
+cffi
+undetected-chromedriver
